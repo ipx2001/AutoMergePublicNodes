@@ -24,7 +24,12 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
-- name: '🇰🇷 韩国 | KOR #1'
+- name: 🇰🇷KR_1|1.3MB/s
+  port: 3128
+  server: 43.155.198.53
+  skip-cert-verify: true
+  type: http
+- name: 🇰🇷 韩国 | KOR
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-kr1.251313.xyz
@@ -32,7 +37,7 @@ proxies:
   sni: www.cloudflare.com
   type: trojan
   udp: true
-- name: '🇰🇷 韩国 | KOR #2'
+- name: 🇰🇷 韩国 | KOR 2
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-kr2.251313.xyz
@@ -40,3 +45,11 @@ proxies:
   sni: www.cloudflare.com
   type: trojan
   udp: true
+- name: '🇰🇷 韩国 | KOR #1'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 43.201.35.76
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
