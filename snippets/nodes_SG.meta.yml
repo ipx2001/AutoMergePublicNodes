@@ -263,83 +263,36 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #1'
-  network: ws
-  port: 2096
-  server: 104.18.40.121
-  servername: dfdgxdf.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: dfdgxdf.pages.dev
-    path: /
-- client-fingerprint: chrome
+- auth: WYkP20f6ry2XbFsvQV1T4PPR
   name: '🇸🇬 新加坡 | SGP #2'
-  network: ws
-  port: 2053
-  server: 172.64.153.187
-  servername: dfdgxdf.pages.dev
-  tls: true
-  type: vless
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  port: 50000
+  server: 13.214.136.57
+  skip-cert-verify: true
+  sni: sg-transit-2.nebulacloud.win
+  tls: false
+  type: hysteria2
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: dfdgxdf.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #3'
-  network: ws
-  port: 2087
-  server: 104.18.35.231
-  servername: dfdgxdf.pages.dev
-  tls: true
-  type: vless
+- alpn:
+  - h3
+  auth: WYkP20f6ry2XbFsvQV1T4PPR
+  down: 200
+  name: 🇸🇬 新加坡 | SGP 2
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  port: 50000
+  server: 13.214.136.57
+  skip-cert-verify: true
+  sni: sg-transit-2.nebulacloud.win
+  type: hysteria2
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: dfdgxdf.pages.dev
-    path: /
+  up: 100
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #5'
+  name: '🇸🇬 新加坡 | SGP #6'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 52.77.228.114
+  server: 56.10.178.56
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #6'
-  network: ws
-  port: 443
-  server: 8.39.125.0
-  servername: dfdgxdf.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: dfdgxdf.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #7'
-  network: ws
-  port: 2096
-  server: 172.64.156.34
-  servername: dfdgxdf.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: dfdgxdf.pages.dev
-    path: /
