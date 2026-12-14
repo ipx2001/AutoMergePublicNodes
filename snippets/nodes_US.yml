@@ -5,12 +5,6 @@ proxies:
   port: 42878
   server: 23.230.52.119
   type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.40.57.134
-  type: ss
 - name: 🇺🇸[www.v2nodes.com] trojan-US-...
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27240
@@ -18,73 +12,6 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #2'
-  network: ws
-  port: 443
-  server: US032020.ssgreen.org
-  servername: US032020.ssgreen.org
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 440d8821-5ea0-4627-9e0b-f5401dec0c26
-  ws-opts:
-    headers:
-      Host: US032020.ssgreen.org
-    path: /wes
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #3'
-  network: ws
-  port: 443
-  server: US122208.ssgreen.org
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: f88f838a-b5b3-4f43-b04e-477cfbfdb0ed
-  ws-opts:
-    headers:
-      Host: US122208.ssgreen.org
-    path: /wes
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #4'
-  network: ws
-  port: 443
-  server: US122202.ssgreen.org
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 8c11be8d-8226-4965-ac32-6a85d43cb4be
-  ws-opts:
-    headers:
-      Host: US122202.ssgreen.org
-    path: /wes
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #5'
-  network: ws
-  port: 443
-  server: JP032011.ssgreen.org
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 6bf2115b-3e69-43bb-9e83-6c27f62b7a71
-  ws-opts:
-    headers:
-      Host: JP032011.ssgreen.org
-    path: /wes
 - alpn:
   - ''
   alterId: 0
@@ -96,27 +23,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #6'
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #7'
+  name: '🇺🇸 美国 | USA #1'
   network: http
   port: 52080
   server: 172.245.106.236
@@ -129,32 +36,19 @@ proxies:
   - ''
   alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #8'
-  network: ws
-  port: 443
-  server: US122206.ssgreen.org
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #2'
+  network: http
+  port: 23567
+  server: 172.245.106.236
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
   udp: true
-  uuid: 1e098421-14bc-4ec7-abea-fb846e9d8b61
-  ws-opts:
-    headers:
-      Host: US122206.ssgreen.org
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #9'
-  network: ws
-  port: 443
-  server: US122207.ssgreen.org
-  servername: US122207.ssgreen.org
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 54f956c6-46f5-4f63-a677-25f9ae9d47cb
-  ws-opts:
-    headers:
-      Host: US122207.ssgreen.org
-    path: /wes
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee

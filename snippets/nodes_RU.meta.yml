@@ -5,16 +5,6 @@ proxies:
   server: 81.177.219.9
   tls: false
   type: hysteria2
-- auth: 0xJ5rAQVkpnQxcwec26DWh
-  name: '🇩🇪 德国 | DEU #4'
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  port: 443
-  server: 188.225.38.181
-  skip-cert-verify: true
-  sni: www.godotengine.org
-  tls: false
-  type: hysteria2
-  udp: true
 - auth: 41edb44c8e
   name: 🇷🇺RU_1|3.2MB/s
   password: 41edb44c8e

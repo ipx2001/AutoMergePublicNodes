@@ -7,6 +7,17 @@ proxies:
   sni: www.godotengine.org
   tls: false
   type: hysteria2
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: grpc
+  port: 443
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
@@ -21,7 +32,18 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  network: grpc
+  port: 443
+  server: 179.254.166.6
+  servername: voucherportal.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -29,20 +51,27 @@ proxies:
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  network: ws
+  port: 443
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  tls: true
+  type: vless
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
+  ws-opts:
+    headers:
+      Host: mintleaf.moltex.click
+    path: /api/de4/stream
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
-  port: 443
-  server: 216.106.187.170
-  servername: kuruish.org
-  tls: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1625...
   password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
@@ -61,19 +90,14 @@ proxies:
   port: 19999
   server: 185.176.204.18
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
-  type: ss
-- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
-  network: tcp
+- name: '🇩🇪 德国 | DEU #7'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -87,72 +111,72 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- encryption: mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0
-  name: '🇩🇪 德国 | DEU #2'
-  network: tcp
-  port: 47936
-  server: 91.107.181.45
-  tls: false
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
+  name: 🇩🇪 德国 | DEU
+  network: grpc
+  port: 443
+  server: 72.56.238.135
+  servername: cobblestone.merlano.monster
+  tls: true
   type: vless
   udp: true
-  uuid: 4cee6452-fc52-4fbb-b45a-b44831dbba3a
+  uuid: 55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 8443
+  server: 5.175.141.7
+  servername: speed.dulacloud.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
   ws-opts:
-    path: /
+    headers:
+      Host: speed.dulacloud.store
+    path: /dula?Telegram-WangCai2
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #3'
-  network: xhttp
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: SabzGrpc
+  name: 🇩🇪 德国 | DEU 9
+  network: grpc
   port: 443
-  server: static.231.249.109.65.clients.your-server.de
-  servername: static.231.249.109.65.clients.your-server.de
+  server: zib.internetsab.cv
+  servername: zib.internetsab.cv
   tls: true
   type: vless
   udp: true
-  uuid: 609d0ec2-8a51-43b4-aef3-c6a7ed7be273
-  xhttp-opts:
-    host: dediextern.your-server.de
-    mode: auto
-    path: /gxh
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #6'
-  network: ws
+  uuid: 66808f1f-28be-450d-bbc1-231ea740e0fa
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #1'
+  network: grpc
   port: 443
-  server: 52.84.222.33
-  servername: d2cm0e01u53o0i.cloudfront.net
+  server: 72.56.238.135
+  servername: cobblestone.merlano.monster
   tls: true
   type: vless
-  udp: true
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  ws-opts:
-    headers:
-      Host: d2cm0e01u53o0i.cloudfront.net
-    path: /
-- encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
-  http-opts:
-    headers:
-      Host:
-      - chess.com
-    method: GET
-    path:
-    - /
-  name: '🇩🇪 德国 | DEU #7'
-  network: http
-  port: 22
-  server: raaz.vsida.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 609d0ec2-8a51-00ff-aef3-c6a7ed7be273
-- auth: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  name: '🇩🇪 德国 | DEU #8'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  uuid: 55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #9'
+  network: grpc
   port: 443
-  server: 31.58.118.183
-  skip-cert-verify: true
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
+  server: zib.internetsab.cv
+  servername: zib.internetsab.cv
+  tls: true
+  type: vless
+  uuid: 66808f1f-28be-450d-bbc1-231ea740e0fa
 - name: DE_speednode_0003
   password: None
   port: 443
