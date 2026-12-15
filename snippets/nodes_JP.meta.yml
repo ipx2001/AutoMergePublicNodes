@@ -1,25 +1,9 @@
 proxies:
-- name: 🇯🇵 11@exclavevpn
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: 38.207.136.9
-  skip-cert-verify: true
-  sni: jp.fuxe-source.top
-  tls: false
-  type: hysteria2
 - name: 🇯🇵 13@exclavevpn
   password: Qgzr9bt3Mk1I7JBPePZa1Q==
   port: 16888
   server: 8.209.253.145
   sni: 8.209.253.145
-  tls: false
-  type: hysteria2
-- name: 🇯🇵 10@exclavevpn
-  password: ae0bdd0d-4269-40df-a263-d3bbebb21ab0
-  port: 3488
-  server: 135.149.36.252
-  skip-cert-verify: true
-  sni: admin.blob.core.windows.net
   tls: false
   type: hysteria2
 - cipher: aes-256-gcm
@@ -68,7 +52,7 @@ proxies:
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.18.189
+  server: 8.216.9.154
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
@@ -80,7 +64,7 @@ proxies:
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.15.30
+  server: 8.216.6.19
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
@@ -92,63 +76,101 @@ proxies:
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.6.223
+  server: 8.211.130.59
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
   password: '!!str 123456'
   port: 5555
-  server: 47.74.17.125
+  server: 8.216.6.223
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.9.217
+  server: 47.74.17.125
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.14.94
+  server: 8.216.9.217
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
   password: '!!str 123456'
   port: 5555
-  server: 47.74.18.249
+  server: 8.216.14.94
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
   password: '!!str 123456'
   port: 5555
-  server: 8.209.249.190
+  server: 47.74.18.249
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
   password: '!!str 123456'
   port: 5555
-  server: 8.209.221.90
+  server: 8.209.249.190
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   password: '!!str 123456'
   port: 5555
+  server: 8.209.221.90
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  password: '!!str 123456'
+  port: 5555
   server: 8.216.17.189
   type: ss
 - name: 🇯🇵[www.v2nodes.com] trojan-JP-...
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27160
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 日本|@ripaojiedian
-  network: tcp
   password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
   port: 27160
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- name: 🇯🇵 日本 | JPN
+  password: 15267f34-bddc-46d2-b274-99a2bd276bad
+  port: 35404
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
   udp: true
+- name: 🇯🇵 日本 | JPN 2
+  password: 2d4cc9df-494c-4d12-9d14-0bacf9829aba
+  port: 35404
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- name: 🇯🇵 日本 | JPN 3
+  password: 75b593ba-6001-450e-a285-d8abf427beb7
+  port: 35404
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- name: 🇯🇵 日本 | JPN 4
+  password: 3dffebd8-311a-4838-8e9b-55f887a044d8
+  port: 35404
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: '🇯🇵 日本 | JPN #1'
+  network: ws
+  port: 443
+  server: 156.154.245.82
+  servername: senflarelink-node-dzt9i6.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-dzt9i6.pages.dev
+    path: /

@@ -26,17 +26,3 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: '🇨🇭 瑞士 | CHE #1'
-  network: xhttp
-  port: 8010
-  server: 185.103.164.69
-  servername: ch3.skskks.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: ch3.skskks.top
-    mode: auto
-    path: /xh
