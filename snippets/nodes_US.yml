@@ -12,10 +12,123 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- cipher: aes-256-cfb
-  name: '🇺🇸 美国 | USA #2'
-  password: amazonskr05
-  port: 443
-  server: 47.251.252.188
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA
+  port: 1270
+  server: 169.197.141.74
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.108.41.71
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 6
+  port: 1270
+  server: 157.254.251.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 美国 | USA 8
+  network: ws
+  password: SvCfTrojanbcdd0a945ddc
+  port: 443
+  server: proxy.csctvawtfagent.com
+  skip-cert-verify: true
+  sni: proxy.csctvawtfagent.com
+  type: trojan
   udp: true
+  ws-opts:
+    headers:
+      Host: proxy.csctvawtfagent.com
+    path: /trojan-cf
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.62.69
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 12
+  port: 11371
+  server: 185.215.133.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #11'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.154.136.130
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #14'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.74
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 17
+  port: 1270
+  server: 92.113.194.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #1'
+  network: tcp
+  port: 1270
+  server: 169.197.141.74
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #4'
+  network: tcp
+  port: 1270
+  server: 157.254.251.17
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 美国 | USA #6'
+  password: SvCfTrojanbcdd0a945ddc
+  port: 443
+  server: proxy.csctvawtfagent.com
+  skip-cert-verify: true
+  sni: proxy.csctvawtfagent.com
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #10'
+  network: tcp
+  port: 11371
+  server: 185.215.133.15
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #15'
+  network: tcp
+  port: 1270
+  server: 92.113.194.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
