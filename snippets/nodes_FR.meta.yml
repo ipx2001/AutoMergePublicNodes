@@ -1,5 +1,5 @@
 proxies:
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   network: ws
   port: 80
   server: ov-france1.09vpn.com

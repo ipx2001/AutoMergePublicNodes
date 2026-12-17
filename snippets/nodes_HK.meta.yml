@@ -34,10 +34,3 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- cipher: aes-256-gcm
-  name: '🇭🇰 香港 | HKG #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-  udp: true
