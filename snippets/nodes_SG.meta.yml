@@ -20,7 +20,7 @@ proxies:
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
     path: /Telegram-XV2ry2?ed=2048
-- name: 🇸🇬[www.v2nodes.com] vless-SG-4...
+- name: '🇸🇬[www.v2nodes.com] vless-SG #1'
   network: ws
   port: 8080
   server: www.gov.se
@@ -32,7 +32,7 @@ proxies:
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
     path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #3'
+- name: '🏳[www.v2nodes.com] vless- #2'
   network: ws
   port: 8080
   server: 104.26.13.31
