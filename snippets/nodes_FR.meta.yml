@@ -96,18 +96,13 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷 法国 | FRA
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
+- name: 🇫🇷 法国 | FRA
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  port: 55619
+  server: 152.175.12.244
   skip-cert-verify: true
-  type: hysteria
-  up: 11
+  sni: www.biliimg.com
+  type: trojan
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
