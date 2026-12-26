@@ -1,4 +1,12 @@
 proxies:
+- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  port: 443
+  server: leviko-de2771.shopingggg.ir
+  tls: false
+  type: vless
+  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
 - cipher: aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -42,138 +50,104 @@ proxies:
   server: 82.153.62.18
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #1'
+  name: 🇩🇪 德国 | DEU
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.145
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.234
-  type: ss
-- client-fingerprint: chrome
-  name: JP_speednode_0047
-  network: tcp
+- name: JP_speednode_0047
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
   skip-cert-verify: true
-  tls: true
   type: trojan
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇩🇪DE_1|1.1MB/s
+  name: 🇩🇪DE_2|3.3MB/s
   password: YxcLKKJQXxQYojaF
   port: 22
   server: 185.184.128.1
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: JP_speednode_0046
+- encryption: none
+  name: 🇩🇪DE_3|1.4MB/s
+  network: ws
+  port: 443
+  server: 37.120.188.7
+  type: vless
+  udp: true
+  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: 37.120.188.7
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/58.0.3029.110 Safari/537.36
+    max-early-data: 2560
+    path: /
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #7'
   network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 5
-  port: 1270
-  server: 64.204.147.53
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 3
-  port: 1270
-  server: 64.204.147.161
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 4
-  port: 1270
-  server: 64.204.147.251
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 6
-  port: 11371
-  server: 64.204.147.69
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 7
-  port: 1270
-  server: 64.204.147.89
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 8
   port: 1270
   server: 82.153.62.44
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #4'
+  network: tcp
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: DK_speednode_0012
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_7|2.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.90
+  type: ss
+  udp: true
+- name: 🇩🇪DE_8|2.6MB/s
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #2'
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
+  tls: true
+  type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '🇩🇪 德国 | DEU #3'
-  network: tcp
-  port: 1270
-  server: 64.204.147.161
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #4'
   network: tcp
   port: 1270
   server: 64.204.147.251
@@ -184,15 +158,6 @@ proxies:
   cipher: auto
   name: '🇩🇪 德国 | DEU #5'
   network: tcp
-  port: 1270
-  server: 64.204.147.53
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #6'
-  network: tcp
   port: 11371
   server: 64.204.147.69
   tls: true
@@ -200,19 +165,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
+  name: '🇩🇪 德国 | DEU #6'
   network: tcp
   port: 1270
   server: 64.204.147.89
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #8'
-  network: tcp
-  port: 1270
-  server: 82.153.62.44
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
