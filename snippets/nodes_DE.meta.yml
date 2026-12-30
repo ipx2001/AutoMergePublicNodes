@@ -1,14 +1,4 @@
 proxies:
-- name: vpnbaz
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  skip-cert-verify: false
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   network: ws
@@ -57,35 +47,6 @@ proxies:
   port: 19999
   server: 82.153.62.54
   type: ss
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 8443
-  server: 84.21.189.167
-  servername: de3.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: '🇩🇪 德国 | DEU #14'
-  network: http
-  port: 80
-  server: grs2.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
@@ -102,6 +63,29 @@ proxies:
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- encryption: mlkem768x25519plus.random.0rtt.100-200-2000.75-0-150.50-0-3333.hdjYClzHrPOHVDpgExHfFCi8hTbAPC_pVqCBiEytQ1U
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    path:
+    - /
+  name: 🇩🇪DE_2|1.7MB/s
+  network: http
+  port: 8080
+  server: sv8.speedur.ir
+  type: vless
+  udp: true
+  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
+  xudp: true
+- name: 🇩🇪DE_3|1.5MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - name: US_speednode_0179
   port: 443
   server: 172.64.68.89
@@ -109,7 +93,29 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_6|3.5MB/s
+- name: DK_speednode_0012
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DE_speednode_0005
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DE_speednode_0006
+  password: None
+  port: 443
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_8|3.4MB/s
   password: None
   port: 443
   server: 149.36.50.1
@@ -118,28 +124,32 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: DK_speednode_0009
+- name: DK_speednode_0014
+  password: None
   port: 9002
-  server: 158.173.154.2
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0013
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_9|4.1MB/s
+- name: 🇩🇪DE_10|3.0MB/s|K001-260618
   password: 'null'
-  port: 9002
-  server: 158.173.154.2
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
+  sub_tag: K001-260618
   tls: true
   type: http
+  udp: true
   username: 'null'
+  x-toolall-mihomo: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_11|3.4MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.38.35.1
+  type: ss
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -161,6 +171,19 @@ proxies:
   server: 47.87.181.176
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #5'
+  network: xhttp
+  port: 8443
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
 - alpn:
   - ''
   alterId: 0
@@ -220,6 +243,22 @@ proxies:
   xhttp-opts:
     mode: packet-up
     path: /connect
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: '🇩🇪 德国 | DEU #14'
+  network: http
+  port: 80
+  server: grs2.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #15'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -258,21 +297,6 @@ proxies:
   type: http
   udp: true
 - name: DE_speednode_0004
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0005
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0006
-  password: None
   port: 443
   server: 193.233.75.115
   skip-cert-verify: true
